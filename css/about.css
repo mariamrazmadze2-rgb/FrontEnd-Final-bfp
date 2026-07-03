@@ -1,0 +1,96 @@
+/* ჩვენს შესახებ ტექსტი*/
+.about-main {
+  padding: 2rem var(--container-padding);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-text h1 {
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.about-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .about-main {
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 3rem;
+    padding: 3rem var(--container-padding);
+  }
+
+  .about-text,
+  .about-image {
+    flex: 1;
+  }
+
+  .about-text h1 {
+    font-size: 2.5rem;
+  }
+}
+/*ნახეთ მეტი*/
+.see-more {
+  padding: 1.5rem var(--container-padding) 3rem;
+  border-radius: 10px;
+}
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  justify-items: center;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 250px;
+  justify-content: center;
+}
+
+.tile img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--acc2, #9E5654);
+  opacity: 50%;
+}
+
+.tile-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(168, 87, 79, 0.75);
+  border-radius: 10px;
+  color: var(--color-text-light);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  padding: 0.5rem 2rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .tile-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .tile {
+    width: 320px;
+  }
+}

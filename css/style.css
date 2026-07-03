@@ -1,0 +1,378 @@
+/* ფონტები */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap');
+
+/*დარესეტება*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/*ცვლადები*/
+:root {
+  --color-primary: #a8574f;
+  --color-primary-dark: #8f4941;
+  --color-bg: #D9D9D9;
+  --color-card: #d9c3b5;
+  --color-cream: #f1e8d5;
+  --color-text: #3a2c26;
+  --color-text-light: #fdf9f2;
+
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'EB Garamond', serif;
+
+  --container-padding: 1rem;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo-text {
+  font-family: var(--font-heading);
+}
+/*ჰედერი*/
+.site-header {
+  position: relative;
+  background-color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem var(--container-padding);
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  order: 1;
+}
+.logo-icon-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--color-cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.logo-icon-wrap img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+}
+
+.logo-text {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  line-height: 1.15;
+}
+
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  order: 3;
+}
+
+.main-nav {
+  display: none;
+  order: 2;
+}
+
+.main-nav a {
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--color-cream);
+  opacity: 0.85;
+  .mobile-only-link {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobile-only-link {
+    display: block;
+  }
+}
+}
+
+/*ტელეფონის მენიუ*/
+@media (max-width: 767px) {
+  .main-nav {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--color-primary-dark);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    z-index: 20;
+  }
+
+  .main-nav.open {
+    max-height: 300px;
+  }
+
+  .main-nav ul {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem var(--container-padding);
+    gap: 1rem;
+  }
+}
+
+/*დესკტოპის ნავიგაცია*/
+@media (min-width: 768px) {
+  .main-nav {
+    display: block;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 0.5rem;
+  }
+
+  .main-nav ul {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .header-icons > a.icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+@media (min-width: 768px) {
+  .site-header--home .header-icons {
+    order: 2;
+  }
+
+  .site-header--home .logo-link {
+    order: 3;
+  }
+}
+
+
+.icon-btn {
+  background: transparent;
+  color: var(--color-text-light);
+  font-size: 1.2rem;
+  width: 2rem;
+  height: 2rem;
+}
+
+.header-icons > a.icon-btn {
+  display: none;
+}
+.main-nav a {
+  position: relative;
+  padding-bottom: 0.2rem;
+  transition: opacity 0.2s ease;
+}
+
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-cream);
+  transition: width 0.25s ease;
+}
+
+.main-nav {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.main-nav a {
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--color-cream);
+  opacity: 0.85;
+}
+
+@media (min-width: 768px) {
+  .main-nav {
+    display: block;
+  }
+
+  .main-nav ul {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .main-nav a {
+    color: var(--color-text-light);
+    font-family: var(--font-body);
+    font-size: 1rem;
+  }
+
+  .header-icons > a.icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+
+
+/*ტექსტის ნაწილი*/
+.story-blurb {
+  padding: 2rem var(--container-padding);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.story-col p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+  .story-blurb {
+    flex-direction: row;
+    gap: 3rem;
+    padding: 3rem var(--container-padding);
+  }
+
+  .story-col {
+    flex: 1;
+  }
+}
+
+/*ნახეთ მეტი*/
+.see-more {
+  padding: 1.5rem var(--container-padding) 3rem;
+}
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.tile img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.tile-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(168, 87, 79, 0.75);
+  color: var(--color-text-light);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  padding: 0.5rem 2rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .tile-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/*Foterei*/
+.site-footer {
+  background-color: var(--color-primary);
+  color: var(--color-text-light);
+  padding: 2rem var(--container-padding);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.footer-brand .logo-text {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.copyright {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+@media (min-width: 768px) {
+  .site-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}

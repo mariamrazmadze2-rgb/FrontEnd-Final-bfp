@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books From The Past</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+
+ <header class="site-header">
+    <a href="index.html" class="logo-link">
+      <div class="logo-icon-wrap">
+        <img src="images/compass-icon.jpg">
+      </div>
+      <h1 class="logo-text">Books From The Past</h1>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="mobile-only-link"><a href="login.html">Profile</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-icons">
+      <a href="login.html" class="icon-btn">
+        <img src="images/icons/profile.svg">
+      </a>
+      <button class="icon-btn" id="cart-btn">
+        <img src="images/icons/cart.svg">
+      </button>
+      <button class="icon-btn menu-toggle" id="menu-toggle">
+        <img src="images/icons/menu.svg">
+      </button>
+    </div>
+  </header>
+<section class="hero"></section>
+  <section class="search-section">
+    <h2>What are you looking for?</h2>
+    <form class="search-form" id="search-form">
+      <input type="text" id="search-input" placeholder="Search...">
+      <button type="submit"><img src="images/icons/search.svg"></button>
+    </form>
+  </section>
+  <section class="product-section" id="categories">
+    <h2 class="section-title">Books</h2>
+
+    <div class="card-carousel">
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="book-1"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/field-flowers.jpg">
+        <h3 class="product-title">Field Flowers – Shirley Hibberd (1874)</h3>
+        <p class="product-price">500 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="book-2"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/petit-roi.jpg">
+        <h3 class="product-title">Le Petit Roi D'ombre – Victor Margueritte (1934)</h3>
+        <p class="product-price">120 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="book-3"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/the-bat.jpg">
+        <h3 class="product-title">The Bat Flies Low – Sax Rohmer (1935)</h3>
+        <p class="product-price">150 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="book-4"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/Faust.jpg">
+        <h3 class="product-title">Faust – Goethe (1832)</h3>
+        <p class="product-price">1100 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+    
+    </div>
+  </section>
+
+  <section class="product-section" id="posters">
+    <h2 class="section-title">Posters</h2>
+    <div class="card-carousel">
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="poster-1"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/L'inhumaine.jpg">
+        <h3 class="product-title">L'Inhumaine – Poster 120x80 CM. (1924)</h3>
+        <p class="product-price">400 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="poster-2"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/cognac_monnet.jpg">
+        <h3 class="product-title">Cognac Monnet – Poster 100x70 CM. (1934)</h3>
+        <p class="product-price">175 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="poster-3"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/chicago_world.jpg">
+        <h3 class="product-title">Chicago World Fair – Poster 66x90 CM. (1934)</h3>
+        <p class="product-price">2000 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="poster-4" ><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/star-wars-IV.jpg">
+        <h3 class="product-title">Star Wars IV - A New Hope – Poster 69x104 CM. (1977)</h3>
+        <p class="product-price">3000 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="product-section" id="new-arrivals">
+    <h2 class="section-title">New</h2>
+    <div class="card-carousel">
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="new-1"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/Faust.jpg">
+        <h3 class="product-title">Faust – Goethe (1832)</h3>
+        <p class="product-price">1100 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="new-2"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/star-wars-IV.jpg">
+        <h3 class="product-title">Star Wars IV - A New Hope – Poster 69x104 CM. (1977)</h3>
+        <p class="product-price">3000 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="new-3"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/petit-roi.jpg">
+        <h3 class="product-title">Le Petit Roi D'ombre – Victor Margueritte (1934)</h3>
+        <p class="product-price">120 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+
+      <article class="product-card">
+        <button class="wishlist-btn" data-id="new-4"><img src="images/icons/heart-outline.svg"></button>
+        <img src="images/Trainspottin.jpg">
+        <h3 class="product-title">Trainspotting – Poster 66x99 CM. Replica</h3>
+        <p class="product-price">175 ₾</p>
+        <a href="#" class="product-link">></a>
+      </article>
+      </div>
+    </section>
+      <section class="story-blurb">
+    <div class="story-col">
+      <p style="font-size: 34px;">We believe every piece has a story to tell and a character of its own. That's why we carefully source and share rare treasures that bring the past into the present.</p>
+    </div>
+    <div class="story-col">
+      <p>Welcome to a place where every object invites you on a journey through time. Here, you'll find rare books, distinctive posters, and carefully curated pieces whose significance reaches far beyond their material worth.
+
+For us, this is more than a store—it's a home for history, memory, and emotion. Every piece carries its own story: the creator's vision, the reader's imagination, and the quiet imprint of time itself. Our mission is to share these stories with you and inspire you to explore a world where time becomes more than just a measure—it becomes an experience.
+
+Discover treasures that speak louder than words.</p>
+    </div>
+  </section>
+
+  <section class="see-more">
+    <h2 class="section-title">See More</h2>
+
+    <div class="tile-grid">
+      <a href="#" class="tile">
+        <img src="images/discounts.jpg">
+        <span class="tile-label">Discounts</span>
+      </a>
+      <a href="#" class="tile">
+        <img src="images/products.jpg">
+        <span class="tile-label">Products</span>
+      </a>
+      <a href="#" class="tile">
+        <img src="images/blog.jpg">
+        <span class="tile-label">Blog</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-col">
+      <p>Contact us — booksfromthepast.info@mail.com</p>
+      <p>Privacy Policy</p>
+      <p>Terms &amp; Conditions</p>
+    </div>
+
+    <div class="footer-col footer-social">
+      <a href="#" aria-label="Instagram"><img src="images/icons/instagram.svg"></a>
+      <a href="#" aria-label="Facebook"><img src="images/icons/facebook.svg"></a>
+      <a href="#" aria-label="LinkedIn"><img src="images/icons/linkedin.svg"></a>
+    </div>
+
+    <div class="footer-col footer-brand">
+    <a href="index.html" class="logo-link">
+    <img src="images/compass-icon.png" alt="" class="logo-icon">
+    <p class="logo-text">Books From the Past</p>
+  </a>
+  <p class="copyright">© 2025 Books From the Past. All rights reserved.</p>
+</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
